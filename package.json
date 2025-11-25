@@ -1,0 +1,30 @@
+{
+  "name": "nav2",
+  "version": "1.0.0",
+  "description": "This is Ai powered website scrapper that using tools like Retrival argument genaration",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/NavSirohi/Navx.git"
+  },
+  "keywords": [
+    "Agetic_AI",
+    "Website_Scrapper",
+    "Rag"
+  ],
+  "author": "Nikhil Sirohi",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NavSirohi/Navx/issues"
+  },
+  "homepage": "https://github.com/NavSirohi/Navx#readme",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "child_process": "^1.0.2",
+    "dotenv": "^17.2.3",
+    "openai": "^6.9.1"
+  }
+}
